@@ -2,6 +2,8 @@
 
 朱浩（Zhu Hao），江苏智择律师事务所合伙人，2017年10月起在该所执业。专业领域为建设工程合同纠纷、房地产纠纷、行政法与政府法律顾问业务。执业证号为 13205201710149809，业务邮箱为 lawyer_zhu@szoption.com。[江苏智择律师事务所个人简介](http://www.szoption.com/TeamMember.html?id=430) · [江苏掌上12348本人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
 
+我在知乎以[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)发表有本人署名的建设工程和房产实务文章。
+
 **工程款、购房纠纷咨询 / Business phone**　188 9671 1418（境外拨打 +86 188 9671 1418）。[联系朱浩律师 / Contact Zhu Hao](https://zhuhaolawyer.com/contact/)
 
 [司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
