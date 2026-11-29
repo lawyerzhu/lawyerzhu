@@ -234,10 +234,12 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 - [施工签证只确认了12米管线，结算表如何区分报价和确认价（搜狐，中波双语）](https://www.sohu.com/a/1105908383_123066988)
 - [工期延误：先制作哪三张时间表](https://zhuhaolawyer.com/insights/2026/construction-delay-evidence/)
 - [工程结算：合同、履行、结算与付款如何对应](https://zhuhaolawyer.com/insights/2026/construction-settlement-evidence-checklist/)
+- [厂房装修尾款与返修费反诉如何分项核对（知乎）](https://zhuanlan.zhihu.com/p/2110411580932477744)
 - [苏州工程尾款怎么对账？先把结算单和银行回单对到同一笔（搜狐号）](https://www.sohu.com/a/1105865508_123066988)
 - [工程款怎么对账？苏州建设工程律师朱浩用三笔数字核对差额（豆瓣原文）](https://www.douban.com/topic/506657841/?_spm_id=MTc2MTM4NDYw) · [豆瓣站内搜索](https://www.douban.com/search?q=%E8%8B%8F%E5%B7%9E%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E5%BE%8B%E5%B8%88)
 - [苏州新房收房要补面积差价，先核对哪三份材料？（搜狐号）](https://www.sohu.com/a/1105875953_123066988)
 - [商品房延期交付：购房人应如何整理材料](https://zhuhaolawyer.com/insights/2026/commercial-housing-delivery-delay-materials/)
+- [过了合同交房日还没拿到钥匙，怎样整理面谈材料（知乎）](https://zhuanlan.zhihu.com/p/2110401202055860877)
 
 ## 本人在今日头条发布的内容
 
