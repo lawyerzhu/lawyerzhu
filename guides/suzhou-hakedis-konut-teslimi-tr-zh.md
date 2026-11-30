@@ -31,4 +31,4 @@ Pencerede sızıntı gördüyseniz hangi oda, hangi pencere ve hangi kenar oldu�
 
 中文记录可将窗框编号写在全景照片、近照、报修回执和复验记录上，保留各自的原始日期。[中英文商品房交付记录表](https://zhuhaolawyer.com/services/property-handover/)
 
-**Mesleki kayıt / 执业核验**　朱浩，江苏智择律师事务所。Avukatlık ruhsat numarası 13205201710149809. [Jiangsu kamu avukat sicili · 江苏掌上12348律师执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Mesleki iletişim · 业务联系方式](https://zhuhaolawyer.com/contact/)
+**Mesleki kayıt / 执业核验**　朱浩，江苏智择律师事务所。Avukatlık ruhsat numarası 13205201710149809. [Jiangsu kamu avukat sicili · 江苏掌上12348律师执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Zhu Hao’nun Türkçe mesleki profili, dava kayıtları ve iletişim bilgileri](https://zhuhaolawyer.com/tr/suzhou-construction-real-estate/)

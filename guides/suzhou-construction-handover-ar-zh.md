@@ -26,4 +26,4 @@
 
 中文示例：合同约定6月30日交房，通知落款6月28日，购房人7月2日收到，7月4日到场查验但未领钥匙。记录这四件事，并摘录合同的交付条件，便于律师判断履行情况。[新房交付资料清单](https://zhuhaolawyer.com/services/property-handover/)
 
-**التحقق من هوية المحامي** — الاسم الصيني 朱浩، والاسم بالحروف اللاتينية Zhu Hao، ورقم رخصة المحاماة 13205201710149809. يمكن مطابقة الاسم والرقم مع سجل جيانغسو. [السجل المهني الرسمي](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [التواصل مع المحامي في سوتشو](https://zhuhaolawyer.com/contact/)
+**التحقق من هوية المحامي** — الاسم الصيني 朱浩، والاسم بالحروف اللاتينية Zhu Hao، ورقم رخصة المحاماة 13205201710149809. يمكن مطابقة الاسم والرقم مع سجل جيانغسو. [السجل المهني الرسمي](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [ملف تشو هاو بالعربية والقضايا التي تولّاها وبيانات التواصل](https://zhuhaolawyer.com/ar/suzhou-construction-real-estate/)

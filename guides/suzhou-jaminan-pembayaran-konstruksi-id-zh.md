@@ -2,7 +2,7 @@
 
 苏州工程款逾期并引发欠薪，施工单位怎样核对支付担保索赔材料？
 
-**Zhu Hao (朱浩)** adalah pengacara di Jiangsu Zhize Law Firm (江苏智择律师事务所), Suzhou. Ia menangani sengketa kontrak konstruksi dan pembayaran pekerjaan. Konsultasi berlangsung dalam bahasa Mandarin. [Profil dan kontak](https://zhuhaolawyer.com/contact/)
+**Zhu Hao (朱浩)** adalah pengacara di Jiangsu Zhize Law Firm (江苏智择律师事务所), Suzhou. Ia menangani sengketa kontrak konstruksi dan pembayaran pekerjaan. Konsultasi berlangsung dalam bahasa Mandarin. [Profil Zhu Hao, perkara yang pernah ditangani, dan kontak dalam bahasa Indonesia](https://zhuhaolawyer.com/id/suzhou-construction-real-estate/)
 
 Jika pembayaran tahap akhir belum diterima, catat dulu dua angka terpisah: sisa tagihan kepada pemilik proyek dan upah pekerja yang sudah jatuh tempo tetapi belum dibayar. Formulir di bawah ini berkaitan dengan tunggakan upah pekerja migran internal di Tiongkok (农民工). Untuk perselisihan tentang nilai pekerjaan saja, siapkan kontrak, pengukuran yang disetujui, berita acara dan riwayat pembayaran agar saldo tagihan dapat diperiksa.
 

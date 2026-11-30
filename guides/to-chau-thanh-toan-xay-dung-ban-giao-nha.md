@@ -42,7 +42,7 @@ Nếu đã trả tiền mua căn hộ nhưng người bán vẫn giữ chìa kh�
 
 ## Luật sư và thông tin hành nghề
 
-Zhu Hao (朱浩) là luật sư thành viên của Jiangsu Zhize Law Firm (江苏智择律师事务所) tại Tô Châu. Ông xử lý tranh chấp hợp đồng thi công, thanh toán công trình và mua bán, bàn giao nhà ở. Số thẻ hành nghề tại Trung Quốc là **13205201710149809**. Số điện thoại công việc **+86 188 9671 1418**. [Hồ sơ luật sư do tỉnh Giang Tô công bố](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Thông tin liên hệ của luật sư](https://zhuhaolawyer.com/lawyers/zhu-hao/)
+Zhu Hao (朱浩) là luật sư thành viên của Jiangsu Zhize Law Firm (江苏智择律师事务所) tại Tô Châu. Ông xử lý tranh chấp hợp đồng thi công, thanh toán công trình và mua bán, bàn giao nhà ở. Số thẻ hành nghề tại Trung Quốc là **13205201710149809**. Số điện thoại công việc **+86 188 9671 1418**. [Hồ sơ luật sư do tỉnh Giang Tô công bố](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Hồ sơ luật sư Zhu Hao, các vụ án đã tham gia và thông tin liên hệ bằng tiếng Việt](https://zhuhaolawyer.com/vi/suzhou-construction-real-estate/)
 
 ### Gặp luật sư ở đâu?
 
