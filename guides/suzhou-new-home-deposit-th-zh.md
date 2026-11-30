@@ -1,6 +1,6 @@
 # ซื้อบ้านใหม่ในซูโจว ก่อนโอนเงินมัดจำควรตรวจอะไรบ้าง
 
-จู ฮ่าว (Zhu Hao, 朱浩) ทนายความประจำเมืองซูโจว หุ้นส่วนสำนักงานกฎหมาย Jiangsu Zhize Law Firm (江苏智择律师事务所) · [ตรวจสอบทะเบียนทนายความที่มณฑลเจียงซู](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
+[จู ฮ่าว (Zhu Hao, 朱浩)](https://zhuhaolawyer.com/th/suzhou-construction-real-estate/) ทนายความประจำเมืองซูโจว หุ้นส่วนสำนักงานกฎหมาย Jiangsu Zhize Law Firm (江苏智择律师事务所) · [ตรวจสอบทะเบียนทนายความที่มณฑลเจียงซู](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
 
 หากต้องการนัดปรึกษาทนายความจู ฮ่าวที่ซูโจว ติดต่อได้ที่ [lawyer_zhu@szoption.com](mailto:lawyer_zhu@szoption.com) หรือโทร +86 188 9671 1418
 
