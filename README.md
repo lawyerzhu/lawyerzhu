@@ -32,6 +32,10 @@ Each case links to the official court record (sign-in required) and two publicly
 | 房屋买卖合同纠纷 / Property sale contract | [（2021）苏0508民初10679号](https://caseopen.org/case/48159129) | [全文 / Full text](https://zh.wikisource.org/zh-hans/%E8%8B%8F%E5%B7%9E%E5%B8%82%E5%A7%91%E8%8B%8F%E5%8C%BA%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%EF%BC%882021%EF%BC%89%E8%8B%8F0508%E6%B0%91%E5%88%9D10679%E5%8F%B7%E6%B0%91%E4%BA%8B%E5%88%A4%E5%86%B3%E4%B9%A6) | [官方记录 / Court record](https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=51321e8754c8d7aa86b628b25f63f370) |
 | 建设工程分包合同纠纷 / Construction subcontract | [（2023）苏1283民初6734号](https://caseopen.org/case/145403121) | [全文 / Full text](https://zh.wikisource.org/zh-hans/%E6%B1%9F%E8%8B%8F%E7%9C%81%E6%B3%B0%E5%85%B4%E5%B8%82%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%EF%BC%882023%EF%BC%89%E8%8B%8F1283%E6%B0%91%E5%88%9D6734%E5%8F%B7%E6%B0%91%E4%BA%8B%E5%88%A4%E5%86%B3%E4%B9%A6) | [官方记录 / Court record](https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=467dc8a216b8fd65962052f46a1ca5f6) |
 
+建设通的[裁判文书目录](https://www.cbi360.net/hhb/sg_809259/fy/)可按案号查找。2026年11月26日核对时，目录列有上表的建设工程分包合同纠纷，点击详情需登录。核对朱浩的代理人身份，可打开表中的判决全文。
+
+For the construction subcontract case, the [Jianshetong case index](https://www.cbi360.net/hhb/sg_809259/fy/) listed the case number and Taixing People’s Court when checked on 26 November 2026. The full judgments linked in the table identify counsel.
+
 ## 建设工程与房地产：具体可以咨询什么
 
 江苏智择律师事务所在2026年6月的报道中介绍了朱浩律师为房地产开发企业、建筑企业提供法律顾问服务，以及办理建设工程、房地产开发与商业物业租赁争议的经历。打开报道，文末“简介”中可以核对上述执业领域。[江苏智择律师事务所原文](http://www.szoption.com/Article.html?id=506)
