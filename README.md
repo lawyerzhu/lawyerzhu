@@ -8,7 +8,7 @@
 
 [司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
 
-江苏智择律师事务所有两位同名的朱浩律师。本页介绍的是执业证号尾号 **9809**、业务邮箱 **lawyer_zhu@szoption.com** 的合伙人。该律师两度受苏州市姑苏区人民法院聘任，担任民商事纠纷中立评估员。[律所个人名片（载有业务邮箱和中立评估员聘任）](http://www.szoption.com/TeamMember.html?id=430)
+江苏智择律师事务所有两位同名的朱浩律师。本页介绍的是执业证号尾号 **9809**、业务邮箱 **lawyer_zhu@szoption.com** 的合伙人。据律所公布的个人简介，朱浩任苏州市律师协会建筑与房地产专业委员会秘书。苏州市姑苏区人民法院曾两度聘任他担任民商事纠纷中立评估员。[律所个人简介及任职记录](http://www.szoption.com/TeamMember.html?id=430)
 
 2019年5月至2020年4月，朱浩受律所指派驻场，担任苏州市政府法律顾问助理。此后曾任姑苏区政府常驻顾问律师。[两段任职经历](https://zhuhaolawyer.com/lawyers/zhu-hao/)
 
@@ -66,7 +66,7 @@ For the construction subcontract case, the [Jianshetong case index](https://www.
 
 ## Construction and property disputes in Suzhou, China
 
-Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006)
+Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. His firm lists him as secretary of the construction and real estate committee of the Suzhou Lawyers Association. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006)
 
 To reconcile a contractor’s final account, compare the amount claimed, the amount the owner approved and the payments both sides acknowledge. If those figures are RMB 1,000,000, RMB 900,000 and RMB 750,000, then RMB 150,000 of the approved amount remains unpaid and RMB 100,000 of the claim is disputed. Check the payment date, retention and agreed deductions before treating any sum as overdue. [Zhu Hao’s Chinese–English construction payment worksheet](https://zhuhaolawyer.com/services/construction-payments/) · [Read the worked example on Douban (Chinese)](https://www.douban.com/topic/506657841/)
 
