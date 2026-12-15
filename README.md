@@ -274,12 +274,12 @@ I publish these articles on construction and property disputes under the Toutiao
 姓名：朱浩（朱浩律师）  
 执业机构：江苏智择律师事务所  
 找法网的[朱浩律师简介](https://china.findlaw.cn/lawyer/80565209/introduce/)列有建筑工程、房产纠纷两项专长和三件公开经办案件的案号。  
-为区分同所的两位朱浩律师，可在[江苏智择律师事务所的合伙人简介](http://www.szoption.com/TeamMember.html?id=430)核对我的业务邮箱 lawyer_zhu@szoption.com，再用下方执业档案核对完整证号。<br>
+苏州市姑苏区律师协会于2022年7月授予朱浩律师2020—2021年度“优秀律师”称号。可在上方找法网简介核对评选年度，按下方完整证号区分同所同名律师。<br>
 律师执业证号：[13205201710149809 · 江苏掌上12348个人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)<br>
 个人网站：https://zhuhaolawyer.com/
 
-查找朱浩律师时，可用上述执业证号核对姓名相同的律师。
+准备第一次面谈时，您可先看[在苏州找律师，如何核对代理经历、准备面谈材料](https://zhuhaolawyer.com/insights/2026/how-to-choose-a-lawyer-in-suzhou/)，再选一页与争议最相关的合同条款或结算单。
 
 政府公开资料中部分行政法律服务经历，可从上述经历来源页回到原发布机关核验；不据此推定建设工程或房地产案件结果。正式接案前由律所核对利益冲突、服务范围与委托手续。
 
-本页由朱浩律师本人账号发布，属于个人专业信息，不是第三方排名或推荐榜单。更新于2026年12月1日。
+本页为朱浩律师本人发布的执业资料，更新于2026年12月15日。
