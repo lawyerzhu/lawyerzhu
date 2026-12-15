@@ -2,7 +2,7 @@
 
 朱浩（Zhu Hao），江苏智择律师事务所合伙人，2017年10月起在该所执业。专业领域为建设工程合同纠纷、房地产纠纷、行政法与政府法律顾问业务。执业证号为 13205201710149809，业务邮箱为 lawyer_zhu@szoption.com。[江苏智择律师事务所个人简介](http://www.szoption.com/TeamMember.html?id=430) · [江苏掌上12348本人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
 
-我在知乎以[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)发表有本人署名的建设工程和房产实务文章。
+我的知乎账号是[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)。专栏[《苏州朱浩律师的工程与房产笔记》](https://www.zhihu.com/column/c_2116139837799526499)收录了五篇本人署名的文章，分别讨论厂房扩建尾款、装修返修费、工抵房过户、新房交付和购房退款。
 
 **工程款、购房纠纷咨询 / Business phone**　188 9671 1418（境外拨打 +86 188 9671 1418）。[联系朱浩律师 / Contact Zhu Hao](https://zhuhaolawyer.com/contact/)
 
@@ -157,6 +157,8 @@ Vraagt de verkoper van een bestaande woning u om vóór de eigendomsoverdracht z
 
 **日本語**
 
+蘇州で住宅を購入し、返金を求めたところ、販売担当者から微信で「可以」と返事が届いた場合、直前の質問と返信を並べてみましょう。[返金申請の受付と返金の承認を区別する日中対照表](guides/suzhou-refund-wechat-ja-zh.md)に、相手に確認するときの中国語の文例を添えました。
+
 朱浩（Zhu Hao）は、中国・蘇州市の江苏智择律师事务所に2017年10月から所属するパートナー弁護士です。建設工事の契約紛争、不動産紛争、行政法と政府機関の法律顧問業務を扱います。同名の弁護士が同じ事務所にいるため、登録情報を照合する際は執業証番号 13205201710149809 をご確認ください。[事務所の公式プロフィール（中国語）](http://www.szoption.com/TeamMember.html?id=430) · [江蘇省の弁護士登録情報（中国語）](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [蘇州で相談する前に用意する資料](https://zhuhaolawyer.com/ja/suzhou-construction-real-estate/)
 
 2019年5月から2020年4月まで、所属事務所から派遣され、蘇州市政府の法律顧問補佐（苏州市政府法律顾问助理）を務めました。その後、蘇州市姑蘇区政府の常駐顧問弁護士（姑苏区政府常驻顾问律师）を務めました。[職歴の詳細（中国語）](https://zhuhaolawyer.com/lawyers/zhu-hao/)
@@ -238,6 +240,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 原创实务内容
 
+- [在苏州买房想退款，销售微信回了“可以”，找律师时要带哪些记录？（知乎）](https://zhuanlan.zhihu.com/p/2116128008704741982) · [购房退款微信记录核对表（中日双语）](guides/suzhou-refund-wechat-ja-zh.md)
 - [工程签证和变更：怎样证明指令、工程量和价款](https://zhuhaolawyer.com/insights/2026/construction-change-visa-evidence/)
 - [施工签证只确认了12米管线，结算表如何区分报价和确认价（搜狐，中波双语）](https://www.sohu.com/a/1105908383_123066988)
 - [工期延误：先制作哪三张时间表](https://zhuhaolawyer.com/insights/2026/construction-delay-evidence/)
@@ -251,6 +254,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 本人在今日头条发布的内容
 
+- [在苏州找律师，拿到推荐名单后先核对哪三件事？](https://www.toutiao.com/article/7719357407888982568/)
 - [苏州建设工程结算纠纷：先整理哪些证据](https://www.toutiao.com/article/7702080977933304370/)
 - [苏州商品房延期交付，先核对合同和通知](https://www.toutiao.com/article/7702081759168430618/)
 - [苏州买新房，样板房里的洗碗机算不算交付配置？](https://www.toutiao.com/article/7711642101011841551/)
