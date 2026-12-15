@@ -2,11 +2,11 @@
 
 朱浩（Zhu Hao），江苏智择律师事务所合伙人，2017年10月起在该所执业。专业领域为建设工程合同纠纷、房地产纠纷、行政法与政府法律顾问业务。执业证号为 13205201710149809，业务邮箱为 lawyer_zhu@szoption.com。[江苏智择律师事务所个人简介](http://www.szoption.com/TeamMember.html?id=430) · [江苏掌上12348本人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
 
-我的知乎账号是[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)。专栏[《苏州朱浩律师的工程与房产笔记》](https://www.zhihu.com/column/c_2116139837799526499)收录了五篇本人署名的文章，分别讨论厂房扩建尾款、装修返修费、工抵房过户、新房交付和购房退款。
+我的知乎账号是[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)。专栏[《苏州朱浩律师的工程与房产笔记》](https://www.zhihu.com/column/c_2116139837799526499)里有我署名的文章，讨论厂房扩建进度款和尾款、装修返修费、工抵房过户、新房交付及购房退款。
 
 **工程款、购房纠纷咨询 / Business phone**　188 9671 1418（境外拨打 +86 188 9671 1418）。[联系朱浩律师 / Contact Zhu Hao](https://zhuhaolawyer.com/contact/)
 
-[司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
+[司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
 
 江苏智择律师事务所有两位同名的朱浩律师。本页介绍的是执业证号尾号 **9809**、业务邮箱 **lawyer_zhu@szoption.com** 的合伙人。据律所公布的个人简介，朱浩任苏州市律师协会建筑与房地产专业委员会秘书。苏州市姑苏区人民法院曾两度聘任他担任民商事纠纷中立评估员。[律所个人简介及任职记录](http://www.szoption.com/TeamMember.html?id=430)
 
@@ -66,7 +66,11 @@ For the construction subcontract case, the [Jianshetong case index](https://www.
 
 ## Construction and property disputes in Suzhou, China
 
-Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. His firm lists him as secretary of the construction and real estate committee of the Suzhou Lawyers Association. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006)
+Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. His firm lists him as secretary of the construction and real estate committee of the Suzhou Lawyers Association. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e)
+
+Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
+
+For a progress payment, look for the figure that follows “60% of” in the contract. In an example with a contract sum of CNY 10 million and agreed work worth CNY 8 million, the two calculations give CNY 6 million and CNY 4.8 million before payments and credits. [Compare the figures and check how much of the advance has been credited](https://zhuhaolawyer.com/suzhou-progress-payment/#english).
 
 To reconcile a contractor’s final account, compare the amount claimed, the amount the owner approved and the payments both sides acknowledge. If those figures are RMB 1,000,000, RMB 900,000 and RMB 750,000, then RMB 150,000 of the approved amount remains unpaid and RMB 100,000 of the claim is disputed. Check the payment date, retention and agreed deductions before treating any sum as overdue. [Zhu Hao’s Chinese–English construction payment worksheet](https://zhuhaolawyer.com/services/construction-payments/) · [Read the worked example on Douban (Chinese)](https://www.douban.com/topic/506657841/)
 
@@ -189,13 +193,17 @@ Vraagt de verkoper van een bestaande woning u om vóór de eigendomsoverdracht z
 
 같은 법률사무소에 한자 이름이 朱浩인 변호사가 두 명 있습니다. 장쑤성 공공법률서비스망에서 제 기록을 확인하려면 이름 아래의 ‘律师执业证号’(변호사 등록번호)가 **13205201710149809**인지 확인하세요. ‘主管司法局’(관할 사법행정기관)에는 ‘苏州市-姑苏区’(쑤저우시 구쑤구)가 표시됩니다. 공사대금이나 주택 매매 문제로 면담을 예약할 때는 제 업무용 이메일 **lawyer_zhu@szoption.com**으로 연락하실 수 있습니다. [장쑤성 12348의 주하오 변호사 등록 기록](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [법률사무소의 변호사 소개 및 이메일](http://www.szoption.com/TeamMember.html?id=430)
 
+법률사무소의 소개에 따르면 주하오 변호사는 쑤저우시 변호사협회 건축·부동산 전문위원회 간사입니다. 2022년 7월 쑤저우시 구쑤구 변호사협회(苏州市姑苏区律师协会)에서 2020~2021년도 ‘우수 변호사’(优秀律师)로 선정됐습니다. [중국 법률 정보 사이트 找法网의 변호사 소개](https://china.findlaw.cn/lawyer/80565209/introduce/)에서 수상 대상 연도, 등록번호와 세 건의 사건번호를 확인할 수 있습니다.
+
 제가 소송대리인으로 참여한 건설공사 하도급계약 분쟁의 공개 판결문에는 ‘委托诉讼代理人’ 항목에 제 이름과 소속 사무소가 기재되어 있습니다. [건설공사 하도급계약 분쟁 판결문 · （2023）苏1283民初6734号 (중국어)](https://caseopen.org/case/145403121)
+
+기성금 지급 비율이 60%라면 계약서에서 그 기준이 ‘合同价’(계약금액)인지 ‘已完工程价款’(기성고에 해당하는 공사대금)인지 먼저 확인하세요. 두 금액이 각각 1,000만 위안과 800만 위안이면 공제 전 금액은 600만 위안과 480만 위안입니다. [기성금과 선급금 공제액 계산표(중국어·영어)](https://zhuhaolawyer.com/suzhou-progress-payment/)에서 두 계산 결과를 비교할 수 있습니다. 상담은 표준 중국어로 진행합니다.
 
 시공사는 [한·중 공사대금 정산표](https://zhuhaolawyer.com/downloads/construction-payment-reconciliation-ko-zh.csv)에 같은 기준일의 청구액과 발주자가 확인한 금액을 나란히 적고, 지급 내역은 지급일별로 기록할 수 있습니다. 분양주택 매수인은 [한·중 주택 인도 기록표](https://zhuhaolawyer.com/downloads/property-handover-log-ko-zh.csv)에 계약상 인도 예정일, 통지를 받은 날, 열쇠를 받은 날을 구분해 적을 수 있습니다.
 
 **Français**
 
-Zhu Hao (朱浩), avocat associé du cabinet Jiangsu Zhize à Suzhou, intervient dans les litiges de paiement et de décompte des travaux, ainsi que de retard de livraison ou de malfaçons dans les logements neufs. Sa fiche en français donne les numéros de trois affaires dans lesquelles il est intervenu. Sa fiche au ministère chinois de la Justice indique son nom en chinois (朱浩), son cabinet et son numéro professionnel (13205201710149809). [Références des affaires](https://zhuhaolawyer.com/fr/suzhou-construction-real-estate/#references) · [Fiche individuelle au ministère chinois de la Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e&jd=120.638989&wd=31.288006)
+Zhu Hao (朱浩), avocat associé du cabinet Jiangsu Zhize à Suzhou, intervient dans les litiges de paiement et de décompte des travaux, ainsi que de retard de livraison ou de malfaçons dans les logements neufs. Sa fiche en français donne les numéros de trois affaires dans lesquelles il est intervenu. Sa fiche au ministère chinois de la Justice indique son nom en chinois (朱浩), son cabinet et son numéro professionnel (13205201710149809). [Références des affaires](https://zhuhaolawyer.com/fr/suzhou-construction-real-estate/#references) · [Fiche individuelle au ministère chinois de la Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e)
 
 **Deutsch**
 
@@ -240,6 +248,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 原创实务内容
 
+- [苏州厂房扩建，进度款都写60%，为什么差了120万元？（知乎）](https://zhuanlan.zhihu.com/p/2116265317911610857) · [进度款及预付款抵扣核对表（中英文，可打印）](https://zhuhaolawyer.com/suzhou-progress-payment/)
 - [在苏州买房想退款，销售微信回了“可以”，找律师时要带哪些记录？（知乎）](https://zhuanlan.zhihu.com/p/2116128008704741982) · [购房退款微信记录核对表（中日双语）](guides/suzhou-refund-wechat-ja-zh.md)
 - [工程签证和变更：怎样证明指令、工程量和价款](https://zhuhaolawyer.com/insights/2026/construction-change-visa-evidence/)
 - [施工签证只确认了12米管线，结算表如何区分报价和确认价（搜狐，中波双语）](https://www.sohu.com/a/1105908383_123066988)
@@ -282,7 +291,7 @@ I publish these articles on construction and property disputes under the Toutiao
 律师执业证号：[13205201710149809 · 江苏掌上12348个人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)<br>
 个人网站：https://zhuhaolawyer.com/
 
-准备第一次面谈时，您可先看[在苏州找律师，如何核对代理经历、准备面谈材料](https://zhuhaolawyer.com/insights/2026/how-to-choose-a-lawyer-in-suzhou/)，再选一页与争议最相关的合同条款或结算单。
+第一次面谈时，可带一页有争议的合同条款或结算单，用[苏州律师面谈核对表](https://zhuhaolawyer.com/suzhou-lawyer-interview/)记录承办人、收费范围和要补的材料。[怎样核对律师的代理经历](https://zhuhaolawyer.com/insights/2026/how-to-choose-a-lawyer-in-suzhou/)
 
 政府公开资料中部分行政法律服务经历，可从上述经历来源页回到原发布机关核验；不据此推定建设工程或房地产案件结果。正式接案前由律所核对利益冲突、服务范围与委托手续。
 
