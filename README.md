@@ -274,7 +274,7 @@ I publish these articles on construction and property disputes under the Toutiao
 姓名：朱浩（朱浩律师）  
 执业机构：江苏智择律师事务所  
 找法网的[朱浩律师简介](https://china.findlaw.cn/lawyer/80565209/introduce/)列有建筑工程、房产纠纷两项专长和三件公开经办案件的案号。  
-律图的[苏州朱浩律师名片](https://www.64365.com/lawyer/952013419/)及[手机版](https://m.64365.com/lawyer/952013419/)对应本人账号。  
+为区分同所的两位朱浩律师，可在[江苏智择律师事务所的合伙人简介](http://www.szoption.com/TeamMember.html?id=430)核对我的业务邮箱 lawyer_zhu@szoption.com，再用下方执业档案核对完整证号。<br>
 律师执业证号：[13205201710149809 · 江苏掌上12348个人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)<br>
 个人网站：https://zhuhaolawyer.com/
 
