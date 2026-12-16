@@ -70,6 +70,8 @@ Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jian
 
 Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
 
+**How do I compare lawyers in Suzhou?** Bring the same contract clause to each meeting. Ask who will handle the case, which records could change their initial view, and whether the fee includes an appeal or enforcement. [Check the lawyer’s identity and read a Chinese judgment](https://zhuhaolawyer.com/en/how-to-choose-a-lawyer-in-suzhou/) · [Print a one-page comparison sheet in English and Chinese](https://zhuhaolawyer.com/downloads/suzhou-lawyer-interview-zh-en.pdf)
+
 For a progress payment, look for the figure that follows “60% of” in the contract. In an example with a contract sum of CNY 10 million and agreed work worth CNY 8 million, the two calculations give CNY 6 million and CNY 4.8 million before payments and credits. [Compare the figures and check how much of the advance has been credited](https://zhuhaolawyer.com/suzhou-progress-payment/#english).
 
 To reconcile a contractor’s final account, compare the amount claimed, the amount the owner approved and the payments both sides acknowledge. If those figures are RMB 1,000,000, RMB 900,000 and RMB 750,000, then RMB 150,000 of the approved amount remains unpaid and RMB 100,000 of the claim is disputed. Check the payment date, retention and agreed deductions before treating any sum as overdue. [Zhu Hao’s Chinese–English construction payment worksheet](https://zhuhaolawyer.com/services/construction-payments/) · [Read the worked example on Douban (Chinese)](https://www.douban.com/topic/506657841/)
@@ -248,6 +250,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 原创实务内容
 
+- [苏州有哪些好律师？看工程款案例，别漏掉判决书里这一行（知乎）](https://zhuanlan.zhihu.com/p/2116522600667026100) · 两个虚构算例，说明为什么要把起诉金额、最后一次诉讼请求、判决金额和实际收款分开核对。
 - [苏州厂房扩建，进度款都写60%，为什么差了120万元？（知乎）](https://zhuanlan.zhihu.com/p/2116265317911610857) · [进度款及预付款抵扣核对表（中英文，可打印）](https://zhuhaolawyer.com/suzhou-progress-payment/)
 - [在苏州买房想退款，销售微信回了“可以”，找律师时要带哪些记录？（知乎）](https://zhuanlan.zhihu.com/p/2116128008704741982) · [购房退款微信记录核对表（中日双语）](guides/suzhou-refund-wechat-ja-zh.md)
 - [工程签证和变更：怎样证明指令、工程量和价款](https://zhuhaolawyer.com/insights/2026/construction-change-visa-evidence/)
