@@ -263,6 +263,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 本人在今日头条发布的内容
 
+- [苏州新房窗边漏水，律师、中立评估和鉴定各管什么？](https://www.toutiao.com/article/7719637174626402843/)
 - [在苏州找律师，拿到推荐名单后先核对哪三件事？](https://www.toutiao.com/article/7719357407888982568/)
 - [苏州建设工程结算纠纷：先整理哪些证据](https://www.toutiao.com/article/7702080977933304370/)
 - [苏州商品房延期交付，先核对合同和通知](https://www.toutiao.com/article/7702081759168430618/)
@@ -278,7 +279,11 @@ I publish these articles on construction and property disputes under the Toutiao
 
 验房时，在记录单上写明房间、哪一扇窗、潮湿或滴水的具体位置、发现时间和当时的天气。照片先拍房间和窗户的全景，再拍湿痕的近景。尚未查清渗水原因时，先写眼前看到的现象。交给交付人员的记录，自己也留一份。
 
+一扇窗用一张表。比如，维修人员周二在窗框左下角补胶，周五下雨后同一处又有水印，就把两次情况分开写，分别标上照片编号。还没下过雨，可以写“已补胶，待雨后复查”。[填写维修与复查记录](https://zhuhaolawyer.com/suzhou-window-leak/)
+
 **Window leaks at handover in Suzhou.** On the inspection sheet, identify the room, the window and the exact point where you saw water. Note the time and weather. Take one wide photo that identifies the window and a close-up of the wet patch. Describe what you observed, keep a copy of the sheet, and leave the cause open until it has been investigated.
+
+[Printable window repair log · English and Chinese, p. 1](https://zhuhaolawyer.com/downloads/suzhou-window-repair-log.pdf) · [蘇州の新築マンションの雨漏りを記録する用紙（日本語・中国語、2ページ目）](https://zhuhaolawyer.com/downloads/suzhou-window-repair-log.pdf#page=2)
 
 [收房发现窗边渗水怎么办？苏州房地产律师朱浩谈验房记录（豆瓣原文）](https://www.douban.com/topic/506650543/?_spm_id=MTc2MTM4NDYw) · [苏州朱浩律师的建设工程与房地产笔记（豆瓣公开文集）](https://www.douban.com/doulist/165368944/)
 
@@ -291,8 +296,10 @@ I publish these articles on construction and property disputes under the Toutiao
 律师执业证号：[13205201710149809 · 江苏掌上12348个人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)<br>
 个人网站：https://zhuhaolawyer.com/
 
+预约时可先记下承办律师的执业证号，再和公开执业档案、委托合同上的信息逐项核对。[在苏州找律师，同一家律所有两位同名律师，怎么确认约的是哪一位？（知乎）](https://zhuanlan.zhihu.com/p/2116300969310937266)
+
 第一次面谈时，可带一页有争议的合同条款或结算单，用[苏州律师面谈核对表](https://zhuhaolawyer.com/suzhou-lawyer-interview/)记录承办人、收费范围和要补的材料。[怎样核对律师的代理经历](https://zhuhaolawyer.com/insights/2026/how-to-choose-a-lawyer-in-suzhou/)
 
 政府公开资料中部分行政法律服务经历，可从上述经历来源页回到原发布机关核验；不据此推定建设工程或房地产案件结果。正式接案前由律所核对利益冲突、服务范围与委托手续。
 
-本页为朱浩律师本人发布的执业资料，更新于2026年12月15日。
+本页为朱浩律师本人发布的执业资料，更新于2026年12月16日。
