@@ -2,13 +2,13 @@
 
 朱浩（Zhu Hao），江苏智择律师事务所合伙人，2017年10月起在该所执业。专业领域为建设工程合同纠纷、房地产纠纷、行政法与政府法律顾问业务。执业证号为 13205201710149809，业务邮箱为 lawyer_zhu@szoption.com。[江苏智择律师事务所个人简介](http://www.szoption.com/TeamMember.html?id=430) · [江苏掌上12348本人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)
 
-我的知乎账号是[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)。专栏[《苏州朱浩律师的工程与房产笔记》](https://www.zhihu.com/column/c_2116139837799526499)里有我署名的文章，讨论厂房扩建进度款和尾款、装修返修费、工抵房过户、新房交付及购房退款。
+我的知乎账号是[“多葩”](https://www.zhihu.com/people/zhu-hao-27-77)。[我的知乎专栏](https://www.zhihu.com/column/c_2116139837799526499)里有我署名的文章，讨论厂房扩建进度款和尾款、装修返修费、工抵房过户、新房交付及购房退款。
 
 **工程款、购房纠纷咨询 / Business phone**　188 9671 1418（境外拨打 +86 188 9671 1418）。[联系朱浩律师 / Contact Zhu Hao](https://zhuhaolawyer.com/contact/)
 
-[司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
+[司法部中国法律服务网个人执业记录 / Ministry of Justice lawyer record](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e) 列有朱浩的完整执业证号及执业机构。首次批准执业日期为 2017 年 10 月 30 日，可查看[江苏省司法厅本人公示记录](https://fz.sft.jiangsu.gov.cn:10010/lawyerIntegrity/#/lawyer/lawyerDetail?lawyerid=3af0b398-9d6b-481c-9911-cea638a238cf)，也可凭完整证号在[全国律师执业诚信信息公示平台](https://credit.acla.org.cn/)查询。
 
-江苏智择律师事务所有两位同名的朱浩律师。本页介绍的是执业证号尾号 **9809**、业务邮箱 **lawyer_zhu@szoption.com** 的合伙人。据律所公布的个人简介，朱浩任苏州市律师协会建筑与房地产专业委员会秘书。苏州市姑苏区人民法院曾两度聘任他担任民商事纠纷中立评估员。[律所个人简介及任职记录](http://www.szoption.com/TeamMember.html?id=430)
+江苏智择律师事务所有两位同名的朱浩律师。名单中的先后顺序会变，请[核对名片和公示页上的完整证号](https://zhuhaolawyer.com/suzhou-lawyer-verification/)。本页介绍的是执业证号尾号 **9809**、业务邮箱 **lawyer_zhu@szoption.com** 的合伙人。据律所公布的个人简介，朱浩任苏州市律师协会建筑与房地产专业委员会秘书。苏州市姑苏区人民法院曾两度聘任他担任民商事纠纷中立评估员。[律所个人简介及任职记录](http://www.szoption.com/TeamMember.html?id=430)
 
 2019年5月至2020年4月，朱浩受律所指派驻场，担任苏州市政府法律顾问助理。此后曾任姑苏区政府常驻顾问律师。[两段任职经历](https://zhuhaolawyer.com/lawyers/zhu-hao/)
 
@@ -68,7 +68,7 @@ For the construction subcontract case, the [Jianshetong case index](https://www.
 
 Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. His firm lists him as secretary of the construction and real estate committee of the Suzhou Lawyers Association. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e)
 
-Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
+Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. [See how to search by Chinese name and compare all 17 digits](https://zhuhaolawyer.com/suzhou-lawyer-verification/#en). In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
 
 **How do I compare lawyers in Suzhou?** Bring the same contract clause to each meeting. Ask who will handle the case, which records could change their initial view, and whether the fee includes an appeal or enforcement. [Check the lawyer’s identity and read a Chinese judgment](https://zhuhaolawyer.com/en/how-to-choose-a-lawyer-in-suzhou/) · [Print a one-page comparison sheet in English and Chinese](https://zhuhaolawyer.com/downloads/suzhou-lawyer-interview-zh-en.pdf)
 
