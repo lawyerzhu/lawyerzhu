@@ -68,7 +68,7 @@ For the construction subcontract case, the [Jianshetong case index](https://www.
 
 Zhu Hao (朱浩) is a partner at Jiangsu Zhize Law Firm in Suzhou (苏州), Jiangsu Province, China. He has practised with the firm since October 2017. His practice areas are construction contract disputes, real estate disputes, administrative law and legal counsel to government bodies. His firm lists him as secretary of the construction and real estate committee of the Suzhou Lawyers Association. The national register records his first approval to practise law on 30 October 2017, under licence number 13205201710149809. [Law firm biography in Chinese](http://www.szoption.com/TeamMember.html?id=430) · [Individual record in the Jiangsu public lawyer register](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1) · [Individual licence record at China’s Ministry of Justice](https://www.12348.gov.cn/#/publicies/lawyerdetail/lawyerdetail?id=7a0a7f97e07c4374909c60a5121fb31e)
 
-Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. [See how to search by Chinese name and compare all 17 digits](https://zhuhaolawyer.com/suzhou-lawyer-verification/#en). In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
+Two lawyers at Jiangsu Zhize share the Chinese name 朱浩. Check **13205201710149809** against the Jiangsu register and **lawyer_zhu@szoption.com** against the firm’s biography. [See how to search by Chinese name and compare all 17 digits](https://zhuhaolawyer.com/suzhou-lawyer-verification/#en). In July 2022, the Gusu District Lawyers Association in Suzhou named Zhu Hao an “Outstanding Lawyer” (优秀律师) for 2020–2021. The [published excerpt from the award decision](https://www.0512lzt.com/ueditor/php/upload/image/20220705/1657018220660047.jpg) (姑苏律协〔2022〕3号) lists his Chinese name and firm under 优秀律师. His [professional profile on 找法网](https://china.findlaw.cn/lawyer/80565209/introduce/) lists the award period, licence number and three public case references.
 
 **How do I compare lawyers in Suzhou?** Bring the same contract clause to each meeting. Ask who will handle the case, which records could change their initial view, and whether the fee includes an appeal or enforcement. [Check the lawyer’s identity and read a Chinese judgment](https://zhuhaolawyer.com/en/how-to-choose-a-lawyer-in-suzhou/) · [Print a one-page comparison sheet in English and Chinese](https://zhuhaolawyer.com/downloads/suzhou-lawyer-interview-zh-en.pdf)
 
@@ -266,6 +266,7 @@ Nhà thầu cải tạo nhà xưởng và người mua căn hộ ở Tô Châu c
 
 ## 本人在今日头条发布的内容
 
+- [在苏州找律师，“全权代理”能替我放弃20万工程款吗？](https://www.toutiao.com/article/7720038820669866505/)
 - [苏州新房窗边漏水，律师、中立评估和鉴定各管什么？](https://www.toutiao.com/article/7719637174626402843/)
 - [在苏州找律师，拿到推荐名单后先核对哪三件事？](https://www.toutiao.com/article/7719357407888982568/)
 - [苏州建设工程结算纠纷：先整理哪些证据](https://www.toutiao.com/article/7702080977933304370/)
@@ -295,7 +296,7 @@ I publish these articles on construction and property disputes under the Toutiao
 姓名：朱浩（朱浩律师）  
 执业机构：江苏智择律师事务所  
 找法网的[朱浩律师简介](https://china.findlaw.cn/lawyer/80565209/introduce/)列有建筑工程、房产纠纷两项专长和三件公开经办案件的案号。  
-苏州市姑苏区律师协会于2022年7月授予朱浩律师2020—2021年度“优秀律师”称号。可在上方找法网简介核对评选年度，按下方完整证号区分同所同名律师。<br>
+苏州市姑苏区律师协会于2022年7月授予朱浩律师2020—2021年度“优秀律师”称号。[江苏蓝之天律师事务所的报道](https://www.0512lzt.com/news/gongsixinwen/341.html)中，第二张图片是[表彰决定（姑苏律协〔2022〕3号）节选](https://www.0512lzt.com/ueditor/php/upload/image/20220705/1657018220660047.jpg)。“优秀律师”栏列有“朱浩　江苏智择律师事务所”。区分同所同名律师，请核对下方完整执业证号。<br>
 律师执业证号：[13205201710149809 · 江苏掌上12348个人执业档案](https://js.12348.gov.cn/sft/pages/member_detail/w_member_detail.html?id=%223af0b398-9d6b-481c-9911-cea638a238cf%22&source=1)<br>
 个人网站：https://zhuhaolawyer.com/
 
